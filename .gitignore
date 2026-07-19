@@ -1,0 +1,8 @@
+*.bak
+*.log
+*.tmp
+*.mdf
+*.ldf
+.vs/
+
+dataset/loan.csv
